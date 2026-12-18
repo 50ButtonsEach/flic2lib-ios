@@ -16,6 +16,12 @@ Have a look at the repository Wiki for further information:
 
 	The API documentation of the flic2lib.framework.
 
+## Flic Mic
+
+Learn how to record audio with the microphone on Flic Mic:
+
+* [Mic Instructions](MIC-INSTRUCTIONS.md)
+
 ## Fall Detection
 
 Please refer to the Fall Detection Documentation:
