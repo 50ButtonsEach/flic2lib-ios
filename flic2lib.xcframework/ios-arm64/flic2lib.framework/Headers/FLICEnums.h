@@ -111,6 +111,8 @@ typedef NS_ENUM(NSInteger, FLICError)
 	FLICErrorUnsupportedOSVersion,
 	/// You are trying to use a FLICButton object that has already been forgotten by the manager. Please discard of your references to this object.
 	FLICErrorAlreadyForgotten,
+	/// The requested security features (application level AES-CTR or x25519 quick verify) were not applied although the button's last known firmware supports them, which indicates a downgrade attack.
+	FLICErrorSecurityNegotiationFailed,
 };
 
 /// The different states that a Flic can be in at any given time.

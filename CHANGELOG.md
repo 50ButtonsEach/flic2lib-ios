@@ -4,6 +4,12 @@
 
 This file documents the changes between different build versions of the `flic2lib.framework`
 
+## flic2lib-ios 1.9.0
+
+### Changes
+
+* Adds support for the microphone on Flic Mic.
+
 ## flic2lib-ios 1.8.0
 
 ### Changes
