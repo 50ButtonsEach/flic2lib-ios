@@ -1,3 +1,6 @@
+> [!WARNING]
+> This is a release candidate of flic2lib-ios 1.9.0. The API might change before the final release.
+
 ![Flic Logo Black](https://user-images.githubusercontent.com/2717016/70526105-1bbaa200-1b49-11ea-9aa0-49e7959300c3.png)
 
 # flic2lib-ios
