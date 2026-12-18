@@ -2,8 +2,8 @@
 triple:          'x86_64-apple-darwin'
 binary-path:     '/Users/oskar/Library/Developer/Xcode/DerivedData/fliclib-dqihhfxoawfgeaechiafcfkhxxvw/ArchiveIntermediates/flic2lib/InstallationBuildProductsLocation/Library/Frameworks/flic2lib.framework/flic2lib'
 relocations:
-  - { offset: 0x6CBC5, size: 0x8, addend: 0x0, symName: _flic2libVersionString, symObjAddr: 0x0, symBinAddr: 0x30240, symSize: 0x0 }
-  - { offset: 0x6CBFA, size: 0x8, addend: 0x0, symName: _flic2libVersionNumber, symObjAddr: 0x30, symBinAddr: 0x30270, symSize: 0x0 }
+  - { offset: 0x6CBC5, size: 0x8, addend: 0x0, symName: _flic2libVersionString, symObjAddr: 0x0, symBinAddr: 0x301D0, symSize: 0x0 }
+  - { offset: 0x6CBFA, size: 0x8, addend: 0x0, symName: _flic2libVersionNumber, symObjAddr: 0x30, symBinAddr: 0x30200, symSize: 0x0 }
   - { offset: 0x6CC37, size: 0x8, addend: 0x0, symName: '+[FLIC2SCLFlicBackendIntegration hexStringFromNSData:]', symObjAddr: 0x0, symBinAddr: 0xED8, symSize: 0xA8 }
   - { offset: 0x6CDED, size: 0x8, addend: 0x0, symName: '+[FLIC2SCLFlicBackendIntegration hexStringFromNSData:]', symObjAddr: 0x0, symBinAddr: 0xED8, symSize: 0xA8 }
   - { offset: 0x6CE9D, size: 0x8, addend: 0x0, symName: '+[FLIC2SCLFlicBackendIntegration hexStringFromData:length:]', symObjAddr: 0xA8, symBinAddr: 0xF80, symSize: 0xA6 }
@@ -42,8 +42,8 @@ relocations:
   - { offset: 0x6F200, size: 0x8, addend: 0x0, symName: '-[FLIC2SCLCircleBuffer .cxx_destruct]', symObjAddr: 0x6E3, symBinAddr: 0x3022, symSize: 0x10 }
   - { offset: 0x6F2C7, size: 0x8, addend: 0x0, symName: '-[FLICBTSessionFirmwareUpdate data]', symObjAddr: 0x0, symBinAddr: 0x3034, symSize: 0xA }
   - { offset: 0x6F2E8, size: 0x8, addend: 0x0, symName: '-[FLICBTSession onData:withChanges:]', symObjAddr: 0x1FDD, symBinAddr: 0x5011, symSize: 0x6957 }
-  - { offset: 0x6F310, size: 0x8, addend: 0x0, symName: '_onData:withChanges:.num_bits_choices', symObjAddr: 0x182D0, symBinAddr: 0x302F0, symSize: 0x0 }
-  - { offset: 0x6F327, size: 0x8, addend: 0x0, symName: '_onData:withChanges:.timestamp_num_bits_choices', symObjAddr: 0x182D4, symBinAddr: 0x302F4, symSize: 0x0 }
+  - { offset: 0x6F310, size: 0x8, addend: 0x0, symName: '_onData:withChanges:.num_bits_choices', symObjAddr: 0x182D0, symBinAddr: 0x30280, symSize: 0x0 }
+  - { offset: 0x6F327, size: 0x8, addend: 0x0, symName: '_onData:withChanges:.timestamp_num_bits_choices', symObjAddr: 0x182D4, symBinAddr: 0x30284, symSize: 0x0 }
   - { offset: 0x771FA, size: 0x8, addend: 0x0, symName: '-[FLICBTSessionFirmwareUpdate data]', symObjAddr: 0x0, symBinAddr: 0x3034, symSize: 0xA }
   - { offset: 0x7722F, size: 0x8, addend: 0x0, symName: '-[FLICBTSessionFirmwareUpdate setData:]', symObjAddr: 0xA, symBinAddr: 0x303E, symSize: 0x11 }
   - { offset: 0x77270, size: 0x8, addend: 0x0, symName: '-[FLICBTSessionFirmwareUpdate ackPos]', symObjAddr: 0x1B, symBinAddr: 0x304F, symSize: 0x9 }
@@ -630,9 +630,9 @@ relocations:
   - { offset: 0x93656, size: 0x8, addend: 0x0, symName: '-[FLICDuoPushTwistNotificationButtonInfo isPressedForAtLeastHalfASecond]', symObjAddr: 0x1BF, symBinAddr: 0x1D3BB, symSize: 0x9 }
   - { offset: 0x936FF, size: 0x8, addend: 0x0, symName: '-[FLICButtonMicBuzzerNote initWithTone:duration:]', symObjAddr: 0x0, symBinAddr: 0x1D3C4, symSize: 0x46 }
   - { offset: 0x93727, size: 0x8, addend: 0x0, symName: '-[FLICButtonMicBuzzerSound durationUnitMs]', symObjAddr: 0x217, symBinAddr: 0x1D5DB, symSize: 0x17 }
-  - { offset: 0x93751, size: 0x8, addend: 0x0, symName: _durationUnitMs.unitMs, symObjAddr: 0x4250, symBinAddr: 0x30350, symSize: 0x0 }
+  - { offset: 0x93751, size: 0x8, addend: 0x0, symName: _durationUnitMs.unitMs, symObjAddr: 0x4250, symBinAddr: 0x302E0, symSize: 0x0 }
   - { offset: 0x937C2, size: 0x8, addend: 0x0, symName: '+[FLICButtonMicStream opusPacketDuration:]', symObjAddr: 0xB0C, symBinAddr: 0x1DED0, symSize: 0xF2 }
-  - { offset: 0x937EE, size: 0x8, addend: 0x0, symName: '_opusPacketDuration:.silkUnits', symObjAddr: 0x4290, symBinAddr: 0x30390, symSize: 0x0 }
+  - { offset: 0x937EE, size: 0x8, addend: 0x0, symName: '_opusPacketDuration:.silkUnits', symObjAddr: 0x4290, symBinAddr: 0x30320, symSize: 0x0 }
   - { offset: 0x94073, size: 0x8, addend: 0x0, symName: '-[FLICButtonMicBuzzerNote initWithTone:duration:]', symObjAddr: 0x0, symBinAddr: 0x1D3C4, symSize: 0x46 }
   - { offset: 0x940CA, size: 0x8, addend: 0x0, symName: '+[FLICButtonMicBuzzerNote toneWithOctave:halftonesAboveC:]', symObjAddr: 0x46, symBinAddr: 0x1D40A, symSize: 0x1A }
   - { offset: 0x9412B, size: 0x8, addend: 0x0, symName: '-[FLICButtonMicBuzzerNote isEqual:]', symObjAddr: 0x60, symBinAddr: 0x1D424, symSize: 0x65 }
@@ -751,13 +751,13 @@ relocations:
   - { offset: 0x96033, size: 0x8, addend: 0x0, symName: '-[FLICButtonMicStream .cxx_destruct]', symObjAddr: 0xEE7, symBinAddr: 0x1E2AB, symSize: 0x10 }
   - { offset: 0x9611E, size: 0x8, addend: 0x0, symName: _curve25519, symObjAddr: 0x0, symBinAddr: 0x1E2BB, symSize: 0x782 }
   - { offset: 0x9612C, size: 0x8, addend: 0x0, symName: _ed25519_verify, symObjAddr: 0x194D, symBinAddr: 0x1FC08, symSize: 0xAA2 }
-  - { offset: 0x96154, size: 0x8, addend: 0x0, symName: _ed25519_verify.pubkey_bytes, symObjAddr: 0x2F70, symBinAddr: 0x30440, symSize: 0x0 }
-  - { offset: 0x96D88, size: 0x8, addend: 0x0, symName: _h_init, symObjAddr: 0x2F90, symBinAddr: 0x30460, symSize: 0x0 }
-  - { offset: 0x96DB7, size: 0x8, addend: 0x0, symName: _k, symObjAddr: 0x2FD0, symBinAddr: 0x304A0, symSize: 0x0 }
-  - { offset: 0x96DD9, size: 0x8, addend: 0x0, symName: _basepoint_mu, symObjAddr: 0x3250, symBinAddr: 0x30720, symSize: 0x0 }
-  - { offset: 0x96E07, size: 0x8, addend: 0x0, symName: _basepoint_order, symObjAddr: 0x3280, symBinAddr: 0x30750, symSize: 0x0 }
-  - { offset: 0x96E1D, size: 0x8, addend: 0x0, symName: _precomp_a, symObjAddr: 0x32B0, symBinAddr: 0x30780, symSize: 0x0 }
-  - { offset: 0x96EAA, size: 0x8, addend: 0x0, symName: _precomp_b, symObjAddr: 0x36F0, symBinAddr: 0x30BC0, symSize: 0x0 }
+  - { offset: 0x96154, size: 0x8, addend: 0x0, symName: _ed25519_verify.pubkey_bytes, symObjAddr: 0x2F70, symBinAddr: 0x303D0, symSize: 0x0 }
+  - { offset: 0x96D88, size: 0x8, addend: 0x0, symName: _h_init, symObjAddr: 0x2F90, symBinAddr: 0x303F0, symSize: 0x0 }
+  - { offset: 0x96DB7, size: 0x8, addend: 0x0, symName: _k, symObjAddr: 0x2FD0, symBinAddr: 0x30430, symSize: 0x0 }
+  - { offset: 0x96DD9, size: 0x8, addend: 0x0, symName: _basepoint_mu, symObjAddr: 0x3250, symBinAddr: 0x306B0, symSize: 0x0 }
+  - { offset: 0x96E07, size: 0x8, addend: 0x0, symName: _basepoint_order, symObjAddr: 0x3280, symBinAddr: 0x306E0, symSize: 0x0 }
+  - { offset: 0x96E1D, size: 0x8, addend: 0x0, symName: _precomp_a, symObjAddr: 0x32B0, symBinAddr: 0x30710, symSize: 0x0 }
+  - { offset: 0x96EAA, size: 0x8, addend: 0x0, symName: _precomp_b, symObjAddr: 0x36F0, symBinAddr: 0x30B50, symSize: 0x0 }
   - { offset: 0x970C3, size: 0x8, addend: 0x0, symName: _curve25519, symObjAddr: 0x0, symBinAddr: 0x1E2BB, symSize: 0x782 }
   - { offset: 0x977B4, size: 0x8, addend: 0x0, symName: _sqr, symObjAddr: 0x879, symBinAddr: 0x1EB34, symSize: 0x570 }
   - { offset: 0x97A2A, size: 0x8, addend: 0x0, symName: _mul, symObjAddr: 0xDE9, symBinAddr: 0x1F0A4, symSize: 0x7A5 }
@@ -874,7 +874,7 @@ relocations:
   - { offset: 0x9ED99, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBPeripheral setLastConnectionEvetReceived:]', symObjAddr: 0x47D8, symBinAddr: 0x26144, symSize: 0x11 }
   - { offset: 0x9EDDA, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBPeripheral .cxx_destruct]', symObjAddr: 0x47E9, symBinAddr: 0x26155, symSize: 0xA0 }
   - { offset: 0x9F5F0, size: 0x8, addend: 0x0, symName: '+[FLICDataStoreButton tableName]', symObjAddr: 0x0, symBinAddr: 0x261F5, symSize: 0xD }
-  - { offset: 0x9F60A, size: 0x8, addend: 0x0, symName: _FLICDataStoreTableButtons, symObjAddr: 0x43D0, symBinAddr: 0x40650, symSize: 0x0 }
+  - { offset: 0x9F60A, size: 0x8, addend: 0x0, symName: _FLICDataStoreTableButtons, symObjAddr: 0x4360, symBinAddr: 0x40650, symSize: 0x0 }
   - { offset: 0x9FC73, size: 0x8, addend: 0x0, symName: '+[FLICDataStoreButton tableName]', symObjAddr: 0x0, symBinAddr: 0x261F5, symSize: 0xD }
   - { offset: 0x9FCA6, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton initWithIdentifier:]', symObjAddr: 0xD, symBinAddr: 0x26202, symSize: 0x6B }
   - { offset: 0x9FD16, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton initWithStatement:]', symObjAddr: 0x78, symBinAddr: 0x2626D, symSize: 0x644 }
@@ -882,176 +882,176 @@ relocations:
   - { offset: 0xA05B2, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton columnsWithFormat:bitMap:]', symObjAddr: 0x70C, symBinAddr: 0x26901, symSize: 0xD46 }
   - { offset: 0xA0ED2, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton applyToPreparedStatement:bitMap:]', symObjAddr: 0x1452, symBinAddr: 0x27647, symSize: 0xBD5 }
   - { offset: 0xA1B73, size: 0x8, addend: 0x0, symName: '+[FLICDataStoreButton tableCreationQuery]', symObjAddr: 0x2027, symBinAddr: 0x2821C, symSize: 0xBAD }
-  - { offset: 0xA250F, size: 0x8, addend: 0x0, symName: '+[FLICDataStoreButton migrateFromVersion:database:]', symObjAddr: 0x2BD4, symBinAddr: 0x28DC9, symSize: 0x7B4 }
-  - { offset: 0xA2AA1, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton identifier]', symObjAddr: 0x3388, symBinAddr: 0x2957D, symSize: 0xA }
-  - { offset: 0xA2AD6, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setIdentifier:]', symObjAddr: 0x3392, symBinAddr: 0x29587, symSize: 0x11 }
-  - { offset: 0xA2B17, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton uuid]', symObjAddr: 0x33A3, symBinAddr: 0x29598, symSize: 0xA }
-  - { offset: 0xA2B4C, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setUuid:]', symObjAddr: 0x33AD, symBinAddr: 0x295A2, symSize: 0x11 }
-  - { offset: 0xA2B8D, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton name]', symObjAddr: 0x33BE, symBinAddr: 0x295B3, symSize: 0xA }
-  - { offset: 0xA2BC2, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setName:]', symObjAddr: 0x33C8, symBinAddr: 0x295BD, symSize: 0x11 }
-  - { offset: 0xA2C03, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton nickname]', symObjAddr: 0x33D9, symBinAddr: 0x295CE, symSize: 0xA }
-  - { offset: 0xA2C38, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setNickname:]', symObjAddr: 0x33E3, symBinAddr: 0x295D8, symSize: 0x11 }
-  - { offset: 0xA2C79, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton bluetoothAddress]', symObjAddr: 0x33F4, symBinAddr: 0x295E9, symSize: 0xA }
-  - { offset: 0xA2CAE, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setBluetoothAddress:]', symObjAddr: 0x33FE, symBinAddr: 0x295F3, symSize: 0x11 }
-  - { offset: 0xA2CEF, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton pairingDataKey]', symObjAddr: 0x340F, symBinAddr: 0x29604, symSize: 0xA }
-  - { offset: 0xA2D24, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setPairingDataKey:]', symObjAddr: 0x3419, symBinAddr: 0x2960E, symSize: 0x11 }
-  - { offset: 0xA2D65, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton serialNumber]', symObjAddr: 0x342A, symBinAddr: 0x2961F, symSize: 0xA }
-  - { offset: 0xA2D9A, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSerialNumber:]', symObjAddr: 0x3434, symBinAddr: 0x29629, symSize: 0x11 }
-  - { offset: 0xA2DDB, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton triggerMode]', symObjAddr: 0x3445, symBinAddr: 0x2963A, symSize: 0xA }
-  - { offset: 0xA2E10, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setTriggerMode:]', symObjAddr: 0x344F, symBinAddr: 0x29644, symSize: 0x9 }
-  - { offset: 0xA2E4D, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton bootId]', symObjAddr: 0x3458, symBinAddr: 0x2964D, symSize: 0x9 }
-  - { offset: 0xA2E82, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setBootId:]', symObjAddr: 0x3461, symBinAddr: 0x29656, symSize: 0x9 }
-  - { offset: 0xA2EBF, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton eventCount]', symObjAddr: 0x346A, symBinAddr: 0x2965F, symSize: 0x2D }
-  - { offset: 0xA2EF6, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setEventCount:]', symObjAddr: 0x3497, symBinAddr: 0x2968C, symSize: 0x2B }
-  - { offset: 0xA2F36, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton autoDisconnectTime]', symObjAddr: 0x34C2, symBinAddr: 0x296B7, symSize: 0xA }
-  - { offset: 0xA2F6B, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setAutoDisconnectTime:]', symObjAddr: 0x34CC, symBinAddr: 0x296C1, symSize: 0xA }
-  - { offset: 0xA2FA8, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton batterylevel]', symObjAddr: 0x34D6, symBinAddr: 0x296CB, symSize: 0x9 }
-  - { offset: 0xA2FDD, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setBatterylevel:]', symObjAddr: 0x34DF, symBinAddr: 0x296D4, symSize: 0x9 }
-  - { offset: 0xA301A, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton addressType]', symObjAddr: 0x34E8, symBinAddr: 0x296DD, symSize: 0xA }
-  - { offset: 0xA304F, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setAddressType:]', symObjAddr: 0x34F2, symBinAddr: 0x296E7, symSize: 0x9 }
-  - { offset: 0xA308C, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton pairingDataIdentifier]', symObjAddr: 0x34FB, symBinAddr: 0x296F0, symSize: 0x9 }
-  - { offset: 0xA30C1, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setPairingDataIdentifier:]', symObjAddr: 0x3504, symBinAddr: 0x296F9, symSize: 0x9 }
-  - { offset: 0xA30FE, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton firmwareVersion]', symObjAddr: 0x350D, symBinAddr: 0x29702, symSize: 0x9 }
-  - { offset: 0xA3133, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setFirmwareVersion:]', symObjAddr: 0x3516, symBinAddr: 0x2970B, symSize: 0x9 }
-  - { offset: 0xA3170, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionTxCounter]', symObjAddr: 0x351F, symBinAddr: 0x29714, symSize: 0xA }
-  - { offset: 0xA31A5, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionTxCounter:]', symObjAddr: 0x3529, symBinAddr: 0x2971E, symSize: 0xA }
-  - { offset: 0xA31E2, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionRxCounter]', symObjAddr: 0x3533, symBinAddr: 0x29728, symSize: 0xD }
-  - { offset: 0xA3217, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionRxCounter:]', symObjAddr: 0x3540, symBinAddr: 0x29735, symSize: 0xD }
-  - { offset: 0xA3254, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionState]', symObjAddr: 0x354D, symBinAddr: 0x29742, symSize: 0x9 }
-  - { offset: 0xA3289, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionState:]', symObjAddr: 0x3556, symBinAddr: 0x2974B, symSize: 0x9 }
-  - { offset: 0xA32C6, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionConnId]', symObjAddr: 0x355F, symBinAddr: 0x29754, symSize: 0x9 }
-  - { offset: 0xA32FB, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionConnId:]', symObjAddr: 0x3568, symBinAddr: 0x2975D, symSize: 0x9 }
-  - { offset: 0xA3338, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionChaskeyKeys]', symObjAddr: 0x3571, symBinAddr: 0x29766, symSize: 0x2C }
-  - { offset: 0xA336F, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionChaskeyKeys:]', symObjAddr: 0x359D, symBinAddr: 0x29792, symSize: 0x23 }
-  - { offset: 0xA33AF, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionReady]', symObjAddr: 0x35C0, symBinAddr: 0x297B5, symSize: 0xA }
-  - { offset: 0xA33E4, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionReady:]', symObjAddr: 0x35CA, symBinAddr: 0x297BF, symSize: 0x9 }
-  - { offset: 0xA3421, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionAesKey]', symObjAddr: 0x35D3, symBinAddr: 0x297C8, symSize: 0xD }
-  - { offset: 0xA3456, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionAesKey:]', symObjAddr: 0x35E0, symBinAddr: 0x297D5, symSize: 0x14 }
-  - { offset: 0xA3497, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionAesTxBlockCounter]', symObjAddr: 0x35F4, symBinAddr: 0x297E9, symSize: 0xD }
-  - { offset: 0xA34CC, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionAesTxBlockCounter:]', symObjAddr: 0x3601, symBinAddr: 0x297F6, symSize: 0xD }
-  - { offset: 0xA3509, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionAesRxBlockCounter]', symObjAddr: 0x360E, symBinAddr: 0x29803, symSize: 0xD }
-  - { offset: 0xA353E, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionAesRxBlockCounter:]', symObjAddr: 0x361B, symBinAddr: 0x29810, symSize: 0xD }
-  - { offset: 0xA357B, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionMicNextShortId]', symObjAddr: 0x3628, symBinAddr: 0x2981D, symSize: 0xA }
-  - { offset: 0xA35B0, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionMicNextShortId:]', symObjAddr: 0x3632, symBinAddr: 0x29827, symSize: 0xA }
-  - { offset: 0xA35ED, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionButtonTimestamp]', symObjAddr: 0x363C, symBinAddr: 0x29831, symSize: 0xD }
-  - { offset: 0xA3622, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionButtonTimestamp:]', symObjAddr: 0x3649, symBinAddr: 0x2983E, symSize: 0xD }
-  - { offset: 0xA365F, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton lastTimestamp]', symObjAddr: 0x3656, symBinAddr: 0x2984B, symSize: 0xD }
-  - { offset: 0xA3694, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setLastTimestamp:]', symObjAddr: 0x3663, symBinAddr: 0x29858, symSize: 0xD }
-  - { offset: 0xA36D1, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionPhoneTimestamp]', symObjAddr: 0x3670, symBinAddr: 0x29865, symSize: 0xD }
-  - { offset: 0xA3706, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionPhoneTimestamp:]', symObjAddr: 0x367D, symBinAddr: 0x29872, symSize: 0xD }
-  - { offset: 0xA3743, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton lastFirmwareCheck]', symObjAddr: 0x368A, symBinAddr: 0x2987F, symSize: 0xE }
-  - { offset: 0xA3778, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setLastFirmwareCheck:]', symObjAddr: 0x3698, symBinAddr: 0x2988D, symSize: 0xE }
-  - { offset: 0xA37B5, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton hidEnabled]', symObjAddr: 0x36A6, symBinAddr: 0x2989B, symSize: 0xA }
-  - { offset: 0xA37EA, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setHidEnabled:]', symObjAddr: 0x36B0, symBinAddr: 0x298A5, symSize: 0x9 }
-  - { offset: 0xA3827, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton lastKnownlinkIsEncrypted]', symObjAddr: 0x36B9, symBinAddr: 0x298AE, symSize: 0xA }
-  - { offset: 0xA385C, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setLastKnownlinkIsEncrypted:]', symObjAddr: 0x36C3, symBinAddr: 0x298B8, symSize: 0x9 }
-  - { offset: 0xA3899, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton lastKnownHasBondInfo]', symObjAddr: 0x36CC, symBinAddr: 0x298C1, symSize: 0xA }
-  - { offset: 0xA38CE, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setLastKnownHasBondInfo:]', symObjAddr: 0x36D6, symBinAddr: 0x298CB, symSize: 0x9 }
-  - { offset: 0xA390B, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton hasConfiguredAdvParams]', symObjAddr: 0x36DF, symBinAddr: 0x298D4, symSize: 0xA }
-  - { offset: 0xA3940, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setHasConfiguredAdvParams:]', symObjAddr: 0x36E9, symBinAddr: 0x298DE, symSize: 0x9 }
-  - { offset: 0xA397D, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton nicknameTimestampUtcMs]', symObjAddr: 0x36F2, symBinAddr: 0x298E7, symSize: 0xD }
-  - { offset: 0xA39B2, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setNicknameTimestampUtcMs:]', symObjAddr: 0x36FF, symBinAddr: 0x298F4, symSize: 0xD }
-  - { offset: 0xA39EF, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton latencyMode]', symObjAddr: 0x370C, symBinAddr: 0x29901, symSize: 0xA }
-  - { offset: 0xA3A24, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setLatencyMode:]', symObjAddr: 0x3716, symBinAddr: 0x2990B, symSize: 0x9 }
-  - { offset: 0xA3A61, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton isDuo]', symObjAddr: 0x371F, symBinAddr: 0x29914, symSize: 0xA }
-  - { offset: 0xA3A96, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setIsDuo:]', symObjAddr: 0x3729, symBinAddr: 0x2991E, symSize: 0x9 }
-  - { offset: 0xA3AD3, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton hasMic]', symObjAddr: 0x3732, symBinAddr: 0x29927, symSize: 0xA }
-  - { offset: 0xA3B08, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setHasMic:]', symObjAddr: 0x373C, symBinAddr: 0x29931, symSize: 0x9 }
-  - { offset: 0xA3B45, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton hasProcessedEndOfQueueMarker]', symObjAddr: 0x3745, symBinAddr: 0x2993A, symSize: 0xA }
-  - { offset: 0xA3B7A, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setHasProcessedEndOfQueueMarker:]', symObjAddr: 0x374F, symBinAddr: 0x29944, symSize: 0x9 }
-  - { offset: 0xA3BB7, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton hasProcessedDiscardedEventAtQueueEnd]', symObjAddr: 0x3758, symBinAddr: 0x2994D, symSize: 0xA }
-  - { offset: 0xA3BEC, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setHasProcessedDiscardedEventAtQueueEnd:]', symObjAddr: 0x3762, symBinAddr: 0x29957, symSize: 0x9 }
-  - { offset: 0xA3C29, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton lastKnownAdvParameters]', symObjAddr: 0x376B, symBinAddr: 0x29960, symSize: 0x40 }
-  - { offset: 0xA3C60, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setLastKnownAdvParameters:]', symObjAddr: 0x37AB, symBinAddr: 0x299A0, symSize: 0x38 }
-  - { offset: 0xA3CA0, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton buttonPublicKey]', symObjAddr: 0x37E3, symBinAddr: 0x299D8, symSize: 0xD }
-  - { offset: 0xA3CD5, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setButtonPublicKey:]', symObjAddr: 0x37F0, symBinAddr: 0x299E5, symSize: 0x14 }
-  - { offset: 0xA3D16, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton quickVerifyEcdhEnabled]', symObjAddr: 0x3804, symBinAddr: 0x299F9, symSize: 0xA }
-  - { offset: 0xA3D4B, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setQuickVerifyEcdhEnabled:]', symObjAddr: 0x380E, symBinAddr: 0x29A03, symSize: 0x9 }
-  - { offset: 0xA3D88, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton .cxx_destruct]', symObjAddr: 0x3817, symBinAddr: 0x29A0C, symSize: 0x7B }
-  - { offset: 0xA3E57, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager initWithDelegate:queue:options:namespace:]', symObjAddr: 0x0, symBinAddr: 0x29A87, symSize: 0x454 }
-  - { offset: 0xA3FD4, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager initWithDelegate:queue:options:namespace:]', symObjAddr: 0x0, symBinAddr: 0x29A87, symSize: 0x454 }
-  - { offset: 0xA437C, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager isScanning]', symObjAddr: 0x454, symBinAddr: 0x29EDB, symSize: 0x1F }
-  - { offset: 0xA43BF, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager state]', symObjAddr: 0x473, symBinAddr: 0x29EFA, symSize: 0x22 }
-  - { offset: 0xA4402, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager retrievePeripheralsWithIdentifiers:]', symObjAddr: 0x495, symBinAddr: 0x29F1C, symSize: 0x207 }
-  - { offset: 0xA4577, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager scanForPeripheralsWithServices:options:]', symObjAddr: 0x69C, symBinAddr: 0x2A123, symSize: 0x16 }
-  - { offset: 0xA45E3, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager stopScan]', symObjAddr: 0x6B2, symBinAddr: 0x2A139, symSize: 0x16 }
-  - { offset: 0xA4622, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager monitorPendingConnections]', symObjAddr: 0x6C8, symBinAddr: 0x2A14F, symSize: 0xB6 }
-  - { offset: 0xA472F, size: 0x8, addend: 0x0, symName: '___51-[FLIC2BCBCentralManager monitorPendingConnections]_block_invoke', symObjAddr: 0x77E, symBinAddr: 0x2A205, symSize: 0x2B2 }
-  - { offset: 0xA4965, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager forgetPeripheral:]', symObjAddr: 0xA50, symBinAddr: 0x2A4B7, symSize: 0x105 }
-  - { offset: 0xA4A69, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager managerDispatchQueue]', symObjAddr: 0xB55, symBinAddr: 0x2A5BC, symSize: 0xE }
-  - { offset: 0xA4AA0, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager internal_setAutoConnectOnPeripheralFromDatabase:]', symObjAddr: 0xB63, symBinAddr: 0x2A5CA, symSize: 0x18E }
-  - { offset: 0xA4C27, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager internal_createBCBPeripheral:]', symObjAddr: 0xCF1, symBinAddr: 0x2A758, symSize: 0x13A }
-  - { offset: 0xA4D88, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager internal_BCBPeripheralFromCBPeripheral:]', symObjAddr: 0xE2B, symBinAddr: 0x2A892, symSize: 0xC0 }
-  - { offset: 0xA4E61, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager centralManagerDidUpdateState:]', symObjAddr: 0xEEB, symBinAddr: 0x2A952, symSize: 0x3B5 }
-  - { offset: 0xA50D3, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager centralManager:willRestoreState:]', symObjAddr: 0x12A0, symBinAddr: 0x2AD07, symSize: 0x2C9 }
-  - { offset: 0xA52EE, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager internal_BCBPeripheralFromCBPeripheralOnDiscovery:]', symObjAddr: 0x1569, symBinAddr: 0x2AFD0, symSize: 0xDC }
-  - { offset: 0xA53DF, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager keepPeripheral:]', symObjAddr: 0x1645, symBinAddr: 0x2B0AC, symSize: 0x148 }
-  - { offset: 0xA5551, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager centralManager:didDiscoverPeripheral:advertisementData:RSSI:]', symObjAddr: 0x178D, symBinAddr: 0x2B1F4, symSize: 0x1E8 }
-  - { offset: 0xA5767, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager centralManager:didConnectPeripheral:]', symObjAddr: 0x1975, symBinAddr: 0x2B3DC, symSize: 0x174 }
-  - { offset: 0xA58E6, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager centralManager:didFailToConnectPeripheral:error:]', symObjAddr: 0x1AE9, symBinAddr: 0x2B550, symSize: 0x277 }
-  - { offset: 0xA5B3D, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager centralManager:didDisconnectPeripheral:error:]', symObjAddr: 0x1D60, symBinAddr: 0x2B7C7, symSize: 0x277 }
-  - { offset: 0xA5D94, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager realManager]', symObjAddr: 0x1FD7, symBinAddr: 0x2BA3E, symSize: 0x14 }
-  - { offset: 0xA5DCB, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager delegate]', symObjAddr: 0x1FEB, symBinAddr: 0x2BA52, symSize: 0xA }
-  - { offset: 0xA5E00, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager setDelegate:]', symObjAddr: 0x1FF5, symBinAddr: 0x2BA5C, symSize: 0xA }
-  - { offset: 0xA5E3D, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager peripheralDictionary]', symObjAddr: 0x1FFF, symBinAddr: 0x2BA66, symSize: 0x14 }
-  - { offset: 0xA5E74, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager setPeripheralDictionary:]', symObjAddr: 0x2013, symBinAddr: 0x2BA7A, symSize: 0xF }
-  - { offset: 0xA5EB3, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager dataStorage]', symObjAddr: 0x2022, symBinAddr: 0x2BA89, symSize: 0x14 }
-  - { offset: 0xA5EEA, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager setDataStorage:]', symObjAddr: 0x2036, symBinAddr: 0x2BA9D, symSize: 0xF }
-  - { offset: 0xA5F29, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager lastConnectionRefresh]', symObjAddr: 0x2045, symBinAddr: 0x2BAAC, symSize: 0x14 }
-  - { offset: 0xA5F60, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager setLastConnectionRefresh:]', symObjAddr: 0x2059, symBinAddr: 0x2BAC0, symSize: 0xF }
-  - { offset: 0xA5F9F, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager .cxx_destruct]', symObjAddr: 0x2068, symBinAddr: 0x2BACF, symSize: 0x49 }
-  - { offset: 0xA61A7, size: 0x8, addend: 0x0, symName: '-[FLICManager(FLICManagerData) setData:]', symObjAddr: 0x0, symBinAddr: 0x2BB18, symSize: 0x16 }
-  - { offset: 0xA6214, size: 0x8, addend: 0x0, symName: '-[FLICManager(FLICManagerData) setData:]', symObjAddr: 0x0, symBinAddr: 0x2BB18, symSize: 0x16 }
-  - { offset: 0xA62C5, size: 0x8, addend: 0x0, symName: '-[FLICManager(FLICManagerData) data]', symObjAddr: 0x16, symBinAddr: 0x2BB2E, symSize: 0x11 }
-  - { offset: 0xA6329, size: 0x8, addend: 0x0, symName: '-[FLICManager(FLICManagerData) applicationLevelEncryptionEnabled]', symObjAddr: 0x27, symBinAddr: 0x2BB3F, symSize: 0x44 }
-  - { offset: 0xA638C, size: 0x8, addend: 0x0, symName: '-[FLICManager(FLICManagerData) setApplicationLevelEncryptionEnabled:]', symObjAddr: 0x6B, symBinAddr: 0x2BB83, symSize: 0x4A }
-  - { offset: 0xA6603, size: 0x8, addend: 0x0, symName: '+[FLICDataStoreManager tableName]', symObjAddr: 0x0, symBinAddr: 0x2BBCD, symSize: 0xD }
-  - { offset: 0xA661D, size: 0x8, addend: 0x0, symName: _FLICDataStoreTableManagers, symObjAddr: 0x6E8, symBinAddr: 0x40658, symSize: 0x0 }
-  - { offset: 0xA66BB, size: 0x8, addend: 0x0, symName: '+[FLICDataStoreManager tableName]', symObjAddr: 0x0, symBinAddr: 0x2BBCD, symSize: 0xD }
-  - { offset: 0xA66EE, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager initWithIdentifier:]', symObjAddr: 0xD, symBinAddr: 0x2BBDA, symSize: 0x6B }
-  - { offset: 0xA675E, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager initWithStatement:]', symObjAddr: 0x78, symBinAddr: 0x2BC45, symSize: 0xCB }
-  - { offset: 0xA6841, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager identifierString]', symObjAddr: 0x143, symBinAddr: 0x2BD10, symSize: 0x50 }
-  - { offset: 0xA68A4, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager columnsWithFormat:bitMap:]', symObjAddr: 0x193, symBinAddr: 0x2BD60, symSize: 0xE7 }
-  - { offset: 0xA6998, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager applyToPreparedStatement:bitMap:]', symObjAddr: 0x27A, symBinAddr: 0x2BE47, symSize: 0x111 }
-  - { offset: 0xA6AF7, size: 0x8, addend: 0x0, symName: '+[FLICDataStoreManager tableCreationQuery]', symObjAddr: 0x38B, symBinAddr: 0x2BF58, symSize: 0x189 }
-  - { offset: 0xA6C3A, size: 0x8, addend: 0x0, symName: '+[FLICDataStoreManager migrateFromVersion:database:]', symObjAddr: 0x514, symBinAddr: 0x2C0E1, symSize: 0x8 }
-  - { offset: 0xA6C92, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager identifier]', symObjAddr: 0x51C, symBinAddr: 0x2C0E9, symSize: 0xA }
-  - { offset: 0xA6CC7, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager setIdentifier:]', symObjAddr: 0x526, symBinAddr: 0x2C0F3, symSize: 0x11 }
-  - { offset: 0xA6D08, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager restorationIdentifier]', symObjAddr: 0x537, symBinAddr: 0x2C104, symSize: 0xA }
-  - { offset: 0xA6D3D, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager setRestorationIdentifier:]', symObjAddr: 0x541, symBinAddr: 0x2C10E, symSize: 0x11 }
-  - { offset: 0xA6D7E, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager .cxx_destruct]', symObjAddr: 0x552, symBinAddr: 0x2C11F, symSize: 0x28 }
-  - { offset: 0xA6E54, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject initWithCharacteristic:data:completion:]', symObjAddr: 0x0, symBinAddr: 0x2C147, symSize: 0xD5 }
-  - { offset: 0xA7058, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject initWithCharacteristic:data:completion:]', symObjAddr: 0x0, symBinAddr: 0x2C147, symSize: 0xD5 }
-  - { offset: 0xA7148, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject characteristic]', symObjAddr: 0xD5, symBinAddr: 0x2C21C, symSize: 0xA }
-  - { offset: 0xA717D, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject setCharacteristic:]', symObjAddr: 0xDF, symBinAddr: 0x2C226, symSize: 0x11 }
-  - { offset: 0xA71BE, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject dataToWrite]', symObjAddr: 0xF0, symBinAddr: 0x2C237, symSize: 0xA }
-  - { offset: 0xA71F3, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject setDataToWrite:]', symObjAddr: 0xFA, symBinAddr: 0x2C241, symSize: 0x11 }
-  - { offset: 0xA7234, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject completionBlockWrite]', symObjAddr: 0x10B, symBinAddr: 0x2C252, symSize: 0x14 }
-  - { offset: 0xA726B, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject setCompletionBlockWrite:]', symObjAddr: 0x11F, symBinAddr: 0x2C266, symSize: 0xF }
-  - { offset: 0xA72AA, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject isWriteWithResponse]', symObjAddr: 0x12E, symBinAddr: 0x2C275, symSize: 0xB }
-  - { offset: 0xA72DF, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject setIsWriteWithResponse:]', symObjAddr: 0x139, symBinAddr: 0x2C280, symSize: 0x9 }
-  - { offset: 0xA731C, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject .cxx_destruct]', symObjAddr: 0x142, symBinAddr: 0x2C289, symSize: 0x33 }
-  - { offset: 0xA73BD, size: 0x8, addend: 0x0, symName: _FLICErrorDomain, symObjAddr: 0x40, symBinAddr: 0x40660, symSize: 0x0 }
-  - { offset: 0xA73FA, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage initWithNamespace:restore:]', symObjAddr: 0x0, symBinAddr: 0x2C2BC, symSize: 0x57A }
-  - { offset: 0xA740D, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage initWithNamespace:restore:]', symObjAddr: 0x0, symBinAddr: 0x2C2BC, symSize: 0x57A }
-  - { offset: 0xA7437, size: 0x8, addend: 0x0, symName: '_initWithNamespace:restore:.stmt_tables_exists', symObjAddr: 0x6018, symBinAddr: 0x4CA28, symSize: 0x0 }
-  - { offset: 0xA744D, size: 0x8, addend: 0x0, symName: '_initWithNamespace:restore:.stmt_version', symObjAddr: 0x6020, symBinAddr: 0x4CA30, symSize: 0x0 }
-  - { offset: 0xA7C38, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage storageObjectFromIdentifier:]', symObjAddr: 0x57A, symBinAddr: 0x2C836, symSize: 0x1AA }
-  - { offset: 0xA7E79, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage storageObjects]', symObjAddr: 0x724, symBinAddr: 0x2C9E0, symSize: 0x1D7 }
-  - { offset: 0xA8090, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage updateStorageObject:]', symObjAddr: 0x8FB, symBinAddr: 0x2CBB7, symSize: 0x196 }
-  - { offset: 0xA82BB, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage addStorageObject:]', symObjAddr: 0xA91, symBinAddr: 0x2CD4D, symSize: 0x196 }
-  - { offset: 0xA84B8, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage removeStorageObjectWithIdentifier:]', symObjAddr: 0xC27, symBinAddr: 0x2CEE3, symSize: 0x147 }
-  - { offset: 0xA8663, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage objectCount]', symObjAddr: 0xD6E, symBinAddr: 0x2D02A, symSize: 0xD3 }
-  - { offset: 0xA8779, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage BCBDBPath]', symObjAddr: 0xE41, symBinAddr: 0x2D0FD, symSize: 0xA }
-  - { offset: 0xA87AE, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage setBCBDBPath:]', symObjAddr: 0xE4B, symBinAddr: 0x2D107, symSize: 0x11 }
-  - { offset: 0xA87EF, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage BCBDB]', symObjAddr: 0xE5C, symBinAddr: 0x2D118, symSize: 0xA }
-  - { offset: 0xA8824, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage setBCBDB:]', symObjAddr: 0xE66, symBinAddr: 0x2D122, symSize: 0xA }
-  - { offset: 0xA8861, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage .cxx_destruct]', symObjAddr: 0xE70, symBinAddr: 0x2D12C, symSize: 0x10 }
-  - { offset: 0xA8924, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorageObject initWithIdentifier:autoConnect:]', symObjAddr: 0x0, symBinAddr: 0x2D13C, symSize: 0x76 }
-  - { offset: 0xA898D, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorageObject initWithIdentifier:autoConnect:]', symObjAddr: 0x0, symBinAddr: 0x2D13C, symSize: 0x76 }
-  - { offset: 0xA8A0D, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorageObject identifier]', symObjAddr: 0x76, symBinAddr: 0x2D1B2, symSize: 0xA }
-  - { offset: 0xA8A42, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorageObject setIdentifier:]', symObjAddr: 0x80, symBinAddr: 0x2D1BC, symSize: 0x11 }
-  - { offset: 0xA8A83, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorageObject autoConnect]', symObjAddr: 0x91, symBinAddr: 0x2D1CD, symSize: 0xB }
-  - { offset: 0xA8AB8, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorageObject setAutoConnect:]', symObjAddr: 0x9C, symBinAddr: 0x2D1D8, symSize: 0x9 }
-  - { offset: 0xA8AF5, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorageObject .cxx_destruct]', symObjAddr: 0xA5, symBinAddr: 0x2D1E1, symSize: 0x10 }
+  - { offset: 0xA250F, size: 0x8, addend: 0x0, symName: '+[FLICDataStoreButton migrateFromVersion:database:]', symObjAddr: 0x2BD4, symBinAddr: 0x28DC9, symSize: 0x73F }
+  - { offset: 0xA2A25, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton identifier]', symObjAddr: 0x3313, symBinAddr: 0x29508, symSize: 0xA }
+  - { offset: 0xA2A5A, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setIdentifier:]', symObjAddr: 0x331D, symBinAddr: 0x29512, symSize: 0x11 }
+  - { offset: 0xA2A9B, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton uuid]', symObjAddr: 0x332E, symBinAddr: 0x29523, symSize: 0xA }
+  - { offset: 0xA2AD0, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setUuid:]', symObjAddr: 0x3338, symBinAddr: 0x2952D, symSize: 0x11 }
+  - { offset: 0xA2B11, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton name]', symObjAddr: 0x3349, symBinAddr: 0x2953E, symSize: 0xA }
+  - { offset: 0xA2B46, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setName:]', symObjAddr: 0x3353, symBinAddr: 0x29548, symSize: 0x11 }
+  - { offset: 0xA2B87, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton nickname]', symObjAddr: 0x3364, symBinAddr: 0x29559, symSize: 0xA }
+  - { offset: 0xA2BBC, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setNickname:]', symObjAddr: 0x336E, symBinAddr: 0x29563, symSize: 0x11 }
+  - { offset: 0xA2BFD, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton bluetoothAddress]', symObjAddr: 0x337F, symBinAddr: 0x29574, symSize: 0xA }
+  - { offset: 0xA2C32, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setBluetoothAddress:]', symObjAddr: 0x3389, symBinAddr: 0x2957E, symSize: 0x11 }
+  - { offset: 0xA2C73, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton pairingDataKey]', symObjAddr: 0x339A, symBinAddr: 0x2958F, symSize: 0xA }
+  - { offset: 0xA2CA8, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setPairingDataKey:]', symObjAddr: 0x33A4, symBinAddr: 0x29599, symSize: 0x11 }
+  - { offset: 0xA2CE9, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton serialNumber]', symObjAddr: 0x33B5, symBinAddr: 0x295AA, symSize: 0xA }
+  - { offset: 0xA2D1E, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSerialNumber:]', symObjAddr: 0x33BF, symBinAddr: 0x295B4, symSize: 0x11 }
+  - { offset: 0xA2D5F, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton triggerMode]', symObjAddr: 0x33D0, symBinAddr: 0x295C5, symSize: 0xA }
+  - { offset: 0xA2D94, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setTriggerMode:]', symObjAddr: 0x33DA, symBinAddr: 0x295CF, symSize: 0x9 }
+  - { offset: 0xA2DD1, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton bootId]', symObjAddr: 0x33E3, symBinAddr: 0x295D8, symSize: 0x9 }
+  - { offset: 0xA2E06, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setBootId:]', symObjAddr: 0x33EC, symBinAddr: 0x295E1, symSize: 0x9 }
+  - { offset: 0xA2E43, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton eventCount]', symObjAddr: 0x33F5, symBinAddr: 0x295EA, symSize: 0x2D }
+  - { offset: 0xA2E7A, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setEventCount:]', symObjAddr: 0x3422, symBinAddr: 0x29617, symSize: 0x2B }
+  - { offset: 0xA2EBA, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton autoDisconnectTime]', symObjAddr: 0x344D, symBinAddr: 0x29642, symSize: 0xA }
+  - { offset: 0xA2EEF, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setAutoDisconnectTime:]', symObjAddr: 0x3457, symBinAddr: 0x2964C, symSize: 0xA }
+  - { offset: 0xA2F2C, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton batterylevel]', symObjAddr: 0x3461, symBinAddr: 0x29656, symSize: 0x9 }
+  - { offset: 0xA2F61, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setBatterylevel:]', symObjAddr: 0x346A, symBinAddr: 0x2965F, symSize: 0x9 }
+  - { offset: 0xA2F9E, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton addressType]', symObjAddr: 0x3473, symBinAddr: 0x29668, symSize: 0xA }
+  - { offset: 0xA2FD3, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setAddressType:]', symObjAddr: 0x347D, symBinAddr: 0x29672, symSize: 0x9 }
+  - { offset: 0xA3010, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton pairingDataIdentifier]', symObjAddr: 0x3486, symBinAddr: 0x2967B, symSize: 0x9 }
+  - { offset: 0xA3045, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setPairingDataIdentifier:]', symObjAddr: 0x348F, symBinAddr: 0x29684, symSize: 0x9 }
+  - { offset: 0xA3082, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton firmwareVersion]', symObjAddr: 0x3498, symBinAddr: 0x2968D, symSize: 0x9 }
+  - { offset: 0xA30B7, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setFirmwareVersion:]', symObjAddr: 0x34A1, symBinAddr: 0x29696, symSize: 0x9 }
+  - { offset: 0xA30F4, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionTxCounter]', symObjAddr: 0x34AA, symBinAddr: 0x2969F, symSize: 0xA }
+  - { offset: 0xA3129, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionTxCounter:]', symObjAddr: 0x34B4, symBinAddr: 0x296A9, symSize: 0xA }
+  - { offset: 0xA3166, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionRxCounter]', symObjAddr: 0x34BE, symBinAddr: 0x296B3, symSize: 0xD }
+  - { offset: 0xA319B, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionRxCounter:]', symObjAddr: 0x34CB, symBinAddr: 0x296C0, symSize: 0xD }
+  - { offset: 0xA31D8, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionState]', symObjAddr: 0x34D8, symBinAddr: 0x296CD, symSize: 0x9 }
+  - { offset: 0xA320D, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionState:]', symObjAddr: 0x34E1, symBinAddr: 0x296D6, symSize: 0x9 }
+  - { offset: 0xA324A, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionConnId]', symObjAddr: 0x34EA, symBinAddr: 0x296DF, symSize: 0x9 }
+  - { offset: 0xA327F, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionConnId:]', symObjAddr: 0x34F3, symBinAddr: 0x296E8, symSize: 0x9 }
+  - { offset: 0xA32BC, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionChaskeyKeys]', symObjAddr: 0x34FC, symBinAddr: 0x296F1, symSize: 0x2C }
+  - { offset: 0xA32F3, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionChaskeyKeys:]', symObjAddr: 0x3528, symBinAddr: 0x2971D, symSize: 0x23 }
+  - { offset: 0xA3333, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionReady]', symObjAddr: 0x354B, symBinAddr: 0x29740, symSize: 0xA }
+  - { offset: 0xA3368, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionReady:]', symObjAddr: 0x3555, symBinAddr: 0x2974A, symSize: 0x9 }
+  - { offset: 0xA33A5, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionAesKey]', symObjAddr: 0x355E, symBinAddr: 0x29753, symSize: 0xD }
+  - { offset: 0xA33DA, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionAesKey:]', symObjAddr: 0x356B, symBinAddr: 0x29760, symSize: 0x14 }
+  - { offset: 0xA341B, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionAesTxBlockCounter]', symObjAddr: 0x357F, symBinAddr: 0x29774, symSize: 0xD }
+  - { offset: 0xA3450, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionAesTxBlockCounter:]', symObjAddr: 0x358C, symBinAddr: 0x29781, symSize: 0xD }
+  - { offset: 0xA348D, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionAesRxBlockCounter]', symObjAddr: 0x3599, symBinAddr: 0x2978E, symSize: 0xD }
+  - { offset: 0xA34C2, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionAesRxBlockCounter:]', symObjAddr: 0x35A6, symBinAddr: 0x2979B, symSize: 0xD }
+  - { offset: 0xA34FF, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionMicNextShortId]', symObjAddr: 0x35B3, symBinAddr: 0x297A8, symSize: 0xA }
+  - { offset: 0xA3534, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionMicNextShortId:]', symObjAddr: 0x35BD, symBinAddr: 0x297B2, symSize: 0xA }
+  - { offset: 0xA3571, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionButtonTimestamp]', symObjAddr: 0x35C7, symBinAddr: 0x297BC, symSize: 0xD }
+  - { offset: 0xA35A6, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionButtonTimestamp:]', symObjAddr: 0x35D4, symBinAddr: 0x297C9, symSize: 0xD }
+  - { offset: 0xA35E3, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton lastTimestamp]', symObjAddr: 0x35E1, symBinAddr: 0x297D6, symSize: 0xD }
+  - { offset: 0xA3618, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setLastTimestamp:]', symObjAddr: 0x35EE, symBinAddr: 0x297E3, symSize: 0xD }
+  - { offset: 0xA3655, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton sessionPhoneTimestamp]', symObjAddr: 0x35FB, symBinAddr: 0x297F0, symSize: 0xD }
+  - { offset: 0xA368A, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setSessionPhoneTimestamp:]', symObjAddr: 0x3608, symBinAddr: 0x297FD, symSize: 0xD }
+  - { offset: 0xA36C7, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton lastFirmwareCheck]', symObjAddr: 0x3615, symBinAddr: 0x2980A, symSize: 0xE }
+  - { offset: 0xA36FC, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setLastFirmwareCheck:]', symObjAddr: 0x3623, symBinAddr: 0x29818, symSize: 0xE }
+  - { offset: 0xA3739, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton hidEnabled]', symObjAddr: 0x3631, symBinAddr: 0x29826, symSize: 0xA }
+  - { offset: 0xA376E, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setHidEnabled:]', symObjAddr: 0x363B, symBinAddr: 0x29830, symSize: 0x9 }
+  - { offset: 0xA37AB, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton lastKnownlinkIsEncrypted]', symObjAddr: 0x3644, symBinAddr: 0x29839, symSize: 0xA }
+  - { offset: 0xA37E0, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setLastKnownlinkIsEncrypted:]', symObjAddr: 0x364E, symBinAddr: 0x29843, symSize: 0x9 }
+  - { offset: 0xA381D, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton lastKnownHasBondInfo]', symObjAddr: 0x3657, symBinAddr: 0x2984C, symSize: 0xA }
+  - { offset: 0xA3852, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setLastKnownHasBondInfo:]', symObjAddr: 0x3661, symBinAddr: 0x29856, symSize: 0x9 }
+  - { offset: 0xA388F, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton hasConfiguredAdvParams]', symObjAddr: 0x366A, symBinAddr: 0x2985F, symSize: 0xA }
+  - { offset: 0xA38C4, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setHasConfiguredAdvParams:]', symObjAddr: 0x3674, symBinAddr: 0x29869, symSize: 0x9 }
+  - { offset: 0xA3901, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton nicknameTimestampUtcMs]', symObjAddr: 0x367D, symBinAddr: 0x29872, symSize: 0xD }
+  - { offset: 0xA3936, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setNicknameTimestampUtcMs:]', symObjAddr: 0x368A, symBinAddr: 0x2987F, symSize: 0xD }
+  - { offset: 0xA3973, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton latencyMode]', symObjAddr: 0x3697, symBinAddr: 0x2988C, symSize: 0xA }
+  - { offset: 0xA39A8, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setLatencyMode:]', symObjAddr: 0x36A1, symBinAddr: 0x29896, symSize: 0x9 }
+  - { offset: 0xA39E5, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton isDuo]', symObjAddr: 0x36AA, symBinAddr: 0x2989F, symSize: 0xA }
+  - { offset: 0xA3A1A, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setIsDuo:]', symObjAddr: 0x36B4, symBinAddr: 0x298A9, symSize: 0x9 }
+  - { offset: 0xA3A57, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton hasMic]', symObjAddr: 0x36BD, symBinAddr: 0x298B2, symSize: 0xA }
+  - { offset: 0xA3A8C, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setHasMic:]', symObjAddr: 0x36C7, symBinAddr: 0x298BC, symSize: 0x9 }
+  - { offset: 0xA3AC9, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton hasProcessedEndOfQueueMarker]', symObjAddr: 0x36D0, symBinAddr: 0x298C5, symSize: 0xA }
+  - { offset: 0xA3AFE, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setHasProcessedEndOfQueueMarker:]', symObjAddr: 0x36DA, symBinAddr: 0x298CF, symSize: 0x9 }
+  - { offset: 0xA3B3B, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton hasProcessedDiscardedEventAtQueueEnd]', symObjAddr: 0x36E3, symBinAddr: 0x298D8, symSize: 0xA }
+  - { offset: 0xA3B70, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setHasProcessedDiscardedEventAtQueueEnd:]', symObjAddr: 0x36ED, symBinAddr: 0x298E2, symSize: 0x9 }
+  - { offset: 0xA3BAD, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton lastKnownAdvParameters]', symObjAddr: 0x36F6, symBinAddr: 0x298EB, symSize: 0x40 }
+  - { offset: 0xA3BE4, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setLastKnownAdvParameters:]', symObjAddr: 0x3736, symBinAddr: 0x2992B, symSize: 0x38 }
+  - { offset: 0xA3C24, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton buttonPublicKey]', symObjAddr: 0x376E, symBinAddr: 0x29963, symSize: 0xD }
+  - { offset: 0xA3C59, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setButtonPublicKey:]', symObjAddr: 0x377B, symBinAddr: 0x29970, symSize: 0x14 }
+  - { offset: 0xA3C9A, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton quickVerifyEcdhEnabled]', symObjAddr: 0x378F, symBinAddr: 0x29984, symSize: 0xA }
+  - { offset: 0xA3CCF, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton setQuickVerifyEcdhEnabled:]', symObjAddr: 0x3799, symBinAddr: 0x2998E, symSize: 0x9 }
+  - { offset: 0xA3D0C, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreButton .cxx_destruct]', symObjAddr: 0x37A2, symBinAddr: 0x29997, symSize: 0x7B }
+  - { offset: 0xA3DDB, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager initWithDelegate:queue:options:namespace:]', symObjAddr: 0x0, symBinAddr: 0x29A12, symSize: 0x454 }
+  - { offset: 0xA3F58, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager initWithDelegate:queue:options:namespace:]', symObjAddr: 0x0, symBinAddr: 0x29A12, symSize: 0x454 }
+  - { offset: 0xA4300, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager isScanning]', symObjAddr: 0x454, symBinAddr: 0x29E66, symSize: 0x1F }
+  - { offset: 0xA4343, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager state]', symObjAddr: 0x473, symBinAddr: 0x29E85, symSize: 0x22 }
+  - { offset: 0xA4386, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager retrievePeripheralsWithIdentifiers:]', symObjAddr: 0x495, symBinAddr: 0x29EA7, symSize: 0x207 }
+  - { offset: 0xA44FB, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager scanForPeripheralsWithServices:options:]', symObjAddr: 0x69C, symBinAddr: 0x2A0AE, symSize: 0x16 }
+  - { offset: 0xA4567, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager stopScan]', symObjAddr: 0x6B2, symBinAddr: 0x2A0C4, symSize: 0x16 }
+  - { offset: 0xA45A6, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager monitorPendingConnections]', symObjAddr: 0x6C8, symBinAddr: 0x2A0DA, symSize: 0xB6 }
+  - { offset: 0xA46B3, size: 0x8, addend: 0x0, symName: '___51-[FLIC2BCBCentralManager monitorPendingConnections]_block_invoke', symObjAddr: 0x77E, symBinAddr: 0x2A190, symSize: 0x2B2 }
+  - { offset: 0xA48E9, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager forgetPeripheral:]', symObjAddr: 0xA50, symBinAddr: 0x2A442, symSize: 0x105 }
+  - { offset: 0xA49ED, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager managerDispatchQueue]', symObjAddr: 0xB55, symBinAddr: 0x2A547, symSize: 0xE }
+  - { offset: 0xA4A24, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager internal_setAutoConnectOnPeripheralFromDatabase:]', symObjAddr: 0xB63, symBinAddr: 0x2A555, symSize: 0x18E }
+  - { offset: 0xA4BAB, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager internal_createBCBPeripheral:]', symObjAddr: 0xCF1, symBinAddr: 0x2A6E3, symSize: 0x13A }
+  - { offset: 0xA4D0C, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager internal_BCBPeripheralFromCBPeripheral:]', symObjAddr: 0xE2B, symBinAddr: 0x2A81D, symSize: 0xC0 }
+  - { offset: 0xA4DE5, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager centralManagerDidUpdateState:]', symObjAddr: 0xEEB, symBinAddr: 0x2A8DD, symSize: 0x3B5 }
+  - { offset: 0xA5057, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager centralManager:willRestoreState:]', symObjAddr: 0x12A0, symBinAddr: 0x2AC92, symSize: 0x2C9 }
+  - { offset: 0xA5272, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager internal_BCBPeripheralFromCBPeripheralOnDiscovery:]', symObjAddr: 0x1569, symBinAddr: 0x2AF5B, symSize: 0xDC }
+  - { offset: 0xA5363, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager keepPeripheral:]', symObjAddr: 0x1645, symBinAddr: 0x2B037, symSize: 0x148 }
+  - { offset: 0xA54D5, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager centralManager:didDiscoverPeripheral:advertisementData:RSSI:]', symObjAddr: 0x178D, symBinAddr: 0x2B17F, symSize: 0x1E8 }
+  - { offset: 0xA56EB, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager centralManager:didConnectPeripheral:]', symObjAddr: 0x1975, symBinAddr: 0x2B367, symSize: 0x174 }
+  - { offset: 0xA586A, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager centralManager:didFailToConnectPeripheral:error:]', symObjAddr: 0x1AE9, symBinAddr: 0x2B4DB, symSize: 0x277 }
+  - { offset: 0xA5AC1, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager centralManager:didDisconnectPeripheral:error:]', symObjAddr: 0x1D60, symBinAddr: 0x2B752, symSize: 0x277 }
+  - { offset: 0xA5D18, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager realManager]', symObjAddr: 0x1FD7, symBinAddr: 0x2B9C9, symSize: 0x14 }
+  - { offset: 0xA5D4F, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager delegate]', symObjAddr: 0x1FEB, symBinAddr: 0x2B9DD, symSize: 0xA }
+  - { offset: 0xA5D84, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager setDelegate:]', symObjAddr: 0x1FF5, symBinAddr: 0x2B9E7, symSize: 0xA }
+  - { offset: 0xA5DC1, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager peripheralDictionary]', symObjAddr: 0x1FFF, symBinAddr: 0x2B9F1, symSize: 0x14 }
+  - { offset: 0xA5DF8, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager setPeripheralDictionary:]', symObjAddr: 0x2013, symBinAddr: 0x2BA05, symSize: 0xF }
+  - { offset: 0xA5E37, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager dataStorage]', symObjAddr: 0x2022, symBinAddr: 0x2BA14, symSize: 0x14 }
+  - { offset: 0xA5E6E, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager setDataStorage:]', symObjAddr: 0x2036, symBinAddr: 0x2BA28, symSize: 0xF }
+  - { offset: 0xA5EAD, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager lastConnectionRefresh]', symObjAddr: 0x2045, symBinAddr: 0x2BA37, symSize: 0x14 }
+  - { offset: 0xA5EE4, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager setLastConnectionRefresh:]', symObjAddr: 0x2059, symBinAddr: 0x2BA4B, symSize: 0xF }
+  - { offset: 0xA5F23, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBCentralManager .cxx_destruct]', symObjAddr: 0x2068, symBinAddr: 0x2BA5A, symSize: 0x49 }
+  - { offset: 0xA612B, size: 0x8, addend: 0x0, symName: '-[FLICManager(FLICManagerData) setData:]', symObjAddr: 0x0, symBinAddr: 0x2BAA3, symSize: 0x16 }
+  - { offset: 0xA6198, size: 0x8, addend: 0x0, symName: '-[FLICManager(FLICManagerData) setData:]', symObjAddr: 0x0, symBinAddr: 0x2BAA3, symSize: 0x16 }
+  - { offset: 0xA6249, size: 0x8, addend: 0x0, symName: '-[FLICManager(FLICManagerData) data]', symObjAddr: 0x16, symBinAddr: 0x2BAB9, symSize: 0x11 }
+  - { offset: 0xA62AD, size: 0x8, addend: 0x0, symName: '-[FLICManager(FLICManagerData) applicationLevelEncryptionEnabled]', symObjAddr: 0x27, symBinAddr: 0x2BACA, symSize: 0x44 }
+  - { offset: 0xA6310, size: 0x8, addend: 0x0, symName: '-[FLICManager(FLICManagerData) setApplicationLevelEncryptionEnabled:]', symObjAddr: 0x6B, symBinAddr: 0x2BB0E, symSize: 0x4A }
+  - { offset: 0xA6587, size: 0x8, addend: 0x0, symName: '+[FLICDataStoreManager tableName]', symObjAddr: 0x0, symBinAddr: 0x2BB58, symSize: 0xD }
+  - { offset: 0xA65A1, size: 0x8, addend: 0x0, symName: _FLICDataStoreTableManagers, symObjAddr: 0x6E8, symBinAddr: 0x40658, symSize: 0x0 }
+  - { offset: 0xA663F, size: 0x8, addend: 0x0, symName: '+[FLICDataStoreManager tableName]', symObjAddr: 0x0, symBinAddr: 0x2BB58, symSize: 0xD }
+  - { offset: 0xA6672, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager initWithIdentifier:]', symObjAddr: 0xD, symBinAddr: 0x2BB65, symSize: 0x6B }
+  - { offset: 0xA66E2, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager initWithStatement:]', symObjAddr: 0x78, symBinAddr: 0x2BBD0, symSize: 0xCB }
+  - { offset: 0xA67C5, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager identifierString]', symObjAddr: 0x143, symBinAddr: 0x2BC9B, symSize: 0x50 }
+  - { offset: 0xA6828, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager columnsWithFormat:bitMap:]', symObjAddr: 0x193, symBinAddr: 0x2BCEB, symSize: 0xE7 }
+  - { offset: 0xA691C, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager applyToPreparedStatement:bitMap:]', symObjAddr: 0x27A, symBinAddr: 0x2BDD2, symSize: 0x111 }
+  - { offset: 0xA6A7B, size: 0x8, addend: 0x0, symName: '+[FLICDataStoreManager tableCreationQuery]', symObjAddr: 0x38B, symBinAddr: 0x2BEE3, symSize: 0x189 }
+  - { offset: 0xA6BBE, size: 0x8, addend: 0x0, symName: '+[FLICDataStoreManager migrateFromVersion:database:]', symObjAddr: 0x514, symBinAddr: 0x2C06C, symSize: 0x8 }
+  - { offset: 0xA6C16, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager identifier]', symObjAddr: 0x51C, symBinAddr: 0x2C074, symSize: 0xA }
+  - { offset: 0xA6C4B, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager setIdentifier:]', symObjAddr: 0x526, symBinAddr: 0x2C07E, symSize: 0x11 }
+  - { offset: 0xA6C8C, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager restorationIdentifier]', symObjAddr: 0x537, symBinAddr: 0x2C08F, symSize: 0xA }
+  - { offset: 0xA6CC1, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager setRestorationIdentifier:]', symObjAddr: 0x541, symBinAddr: 0x2C099, symSize: 0x11 }
+  - { offset: 0xA6D02, size: 0x8, addend: 0x0, symName: '-[FLICDataStoreManager .cxx_destruct]', symObjAddr: 0x552, symBinAddr: 0x2C0AA, symSize: 0x28 }
+  - { offset: 0xA6DD8, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject initWithCharacteristic:data:completion:]', symObjAddr: 0x0, symBinAddr: 0x2C0D2, symSize: 0xD5 }
+  - { offset: 0xA6FDC, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject initWithCharacteristic:data:completion:]', symObjAddr: 0x0, symBinAddr: 0x2C0D2, symSize: 0xD5 }
+  - { offset: 0xA70CC, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject characteristic]', symObjAddr: 0xD5, symBinAddr: 0x2C1A7, symSize: 0xA }
+  - { offset: 0xA7101, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject setCharacteristic:]', symObjAddr: 0xDF, symBinAddr: 0x2C1B1, symSize: 0x11 }
+  - { offset: 0xA7142, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject dataToWrite]', symObjAddr: 0xF0, symBinAddr: 0x2C1C2, symSize: 0xA }
+  - { offset: 0xA7177, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject setDataToWrite:]', symObjAddr: 0xFA, symBinAddr: 0x2C1CC, symSize: 0x11 }
+  - { offset: 0xA71B8, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject completionBlockWrite]', symObjAddr: 0x10B, symBinAddr: 0x2C1DD, symSize: 0x14 }
+  - { offset: 0xA71EF, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject setCompletionBlockWrite:]', symObjAddr: 0x11F, symBinAddr: 0x2C1F1, symSize: 0xF }
+  - { offset: 0xA722E, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject isWriteWithResponse]', symObjAddr: 0x12E, symBinAddr: 0x2C200, symSize: 0xB }
+  - { offset: 0xA7263, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject setIsWriteWithResponse:]', symObjAddr: 0x139, symBinAddr: 0x2C20B, symSize: 0x9 }
+  - { offset: 0xA72A0, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBWriteObject .cxx_destruct]', symObjAddr: 0x142, symBinAddr: 0x2C214, symSize: 0x33 }
+  - { offset: 0xA7341, size: 0x8, addend: 0x0, symName: _FLICErrorDomain, symObjAddr: 0x40, symBinAddr: 0x40660, symSize: 0x0 }
+  - { offset: 0xA737E, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage initWithNamespace:restore:]', symObjAddr: 0x0, symBinAddr: 0x2C247, symSize: 0x57A }
+  - { offset: 0xA7391, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage initWithNamespace:restore:]', symObjAddr: 0x0, symBinAddr: 0x2C247, symSize: 0x57A }
+  - { offset: 0xA73BB, size: 0x8, addend: 0x0, symName: '_initWithNamespace:restore:.stmt_tables_exists', symObjAddr: 0x6018, symBinAddr: 0x4CA28, symSize: 0x0 }
+  - { offset: 0xA73D1, size: 0x8, addend: 0x0, symName: '_initWithNamespace:restore:.stmt_version', symObjAddr: 0x6020, symBinAddr: 0x4CA30, symSize: 0x0 }
+  - { offset: 0xA7BBC, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage storageObjectFromIdentifier:]', symObjAddr: 0x57A, symBinAddr: 0x2C7C1, symSize: 0x1AA }
+  - { offset: 0xA7DFD, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage storageObjects]', symObjAddr: 0x724, symBinAddr: 0x2C96B, symSize: 0x1D7 }
+  - { offset: 0xA8014, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage updateStorageObject:]', symObjAddr: 0x8FB, symBinAddr: 0x2CB42, symSize: 0x196 }
+  - { offset: 0xA823F, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage addStorageObject:]', symObjAddr: 0xA91, symBinAddr: 0x2CCD8, symSize: 0x196 }
+  - { offset: 0xA843C, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage removeStorageObjectWithIdentifier:]', symObjAddr: 0xC27, symBinAddr: 0x2CE6E, symSize: 0x147 }
+  - { offset: 0xA85E7, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage objectCount]', symObjAddr: 0xD6E, symBinAddr: 0x2CFB5, symSize: 0xD3 }
+  - { offset: 0xA86FD, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage BCBDBPath]', symObjAddr: 0xE41, symBinAddr: 0x2D088, symSize: 0xA }
+  - { offset: 0xA8732, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage setBCBDBPath:]', symObjAddr: 0xE4B, symBinAddr: 0x2D092, symSize: 0x11 }
+  - { offset: 0xA8773, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage BCBDB]', symObjAddr: 0xE5C, symBinAddr: 0x2D0A3, symSize: 0xA }
+  - { offset: 0xA87A8, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage setBCBDB:]', symObjAddr: 0xE66, symBinAddr: 0x2D0AD, symSize: 0xA }
+  - { offset: 0xA87E5, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorage .cxx_destruct]', symObjAddr: 0xE70, symBinAddr: 0x2D0B7, symSize: 0x10 }
+  - { offset: 0xA88A8, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorageObject initWithIdentifier:autoConnect:]', symObjAddr: 0x0, symBinAddr: 0x2D0C7, symSize: 0x76 }
+  - { offset: 0xA8911, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorageObject initWithIdentifier:autoConnect:]', symObjAddr: 0x0, symBinAddr: 0x2D0C7, symSize: 0x76 }
+  - { offset: 0xA8991, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorageObject identifier]', symObjAddr: 0x76, symBinAddr: 0x2D13D, symSize: 0xA }
+  - { offset: 0xA89C6, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorageObject setIdentifier:]', symObjAddr: 0x80, symBinAddr: 0x2D147, symSize: 0x11 }
+  - { offset: 0xA8A07, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorageObject autoConnect]', symObjAddr: 0x91, symBinAddr: 0x2D158, symSize: 0xB }
+  - { offset: 0xA8A3C, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorageObject setAutoConnect:]', symObjAddr: 0x9C, symBinAddr: 0x2D163, symSize: 0x9 }
+  - { offset: 0xA8A79, size: 0x8, addend: 0x0, symName: '-[FLIC2BCBDataStorageObject .cxx_destruct]', symObjAddr: 0xA5, symBinAddr: 0x2D16C, symSize: 0x10 }
 ...
